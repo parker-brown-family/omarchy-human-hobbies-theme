@@ -2,7 +2,7 @@
 
 A dark Omarchy theme. Dark, quiet greys and one gentle lavender.
 
-![A steel robot with a lavender face in its helmet waters potted plants, with the palette card and a small system monitor in dark grey and lavender](preview.png)
+![A steel robot with a lavender face in its helmet waters potted plants, with a small Terminal Delight window, the palette card and a system monitor in dark grey and lavender](preview.png)
 
 ## Install
 
