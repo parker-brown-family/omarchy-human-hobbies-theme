@@ -4,6 +4,10 @@ A dark Omarchy theme. Dark, quiet greys and one gentle lavender.
 
 ![A steel robot with a lavender face in its helmet waters potted plants, with a small Terminal Delight window, the palette card and a system monitor in dark grey and lavender](preview.png)
 
+![A photographer raises a camera and the flashbulb fires at the woodworker and the robot](https://raw.githubusercontent.com/parker-brown-family/omarchy-human-hobbies-theme/895825298d97d1787b884332462408298cf87b0e/film-1.webp)
+
+The woodworker opens with this film: the flashbulb fires.
+
 ## Install
 
 ```
